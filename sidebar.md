@@ -16,5 +16,6 @@
 - [Google Cardboard Guide](/cardboard.md)
 - [Obtaining Logs](/obtaining-logs.md)
 - [Common Issues](/common-issues.md)
+- [AI Skills](/ai-skills.md)
 - [Update the SDK](/update-the-sdk.md)
 - [Releases](/releases.md)
